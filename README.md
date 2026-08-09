@@ -1,3 +1,5 @@
+
+
 ## 1. 功能  
 spark sql工具，自己配置spark表，就可以类似于hive命令行的操作，
 也可以配置sql语句，直接执行
@@ -36,7 +38,7 @@ conf_table/operator.conf文件
 ```
 ifreturnrow=true
 sql1=select * from aa
-sql2 = sql * from bb
+sql2 = select * from bb
 sql3 = select * from cc
 sql.chain = sql1###sql2###sql3
 operator.chain=save:path1&&splitSng:,###save:path2###save:path3
@@ -54,4 +56,3 @@ con_table/operator.conf中的ifreturnrow写成false
 ### 3. 调试
 IDEA或者ecipse调试,如果用到交互的方式，  
 需要在VM中加  -Djline.terminal=jline.UnsupportedTerminal
-
